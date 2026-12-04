@@ -11,6 +11,9 @@ usando quatro algoritmos:
 O programa conta as **multiplicações elementares** (posição × posição), mede o
 **tempo de execução** e confere **todos** os resultados com `java.math.BigInteger`.
 
+> A análise de complexidade (Parte II do enunciado) está em [ANALISE.md](ANALISE.md) (versão completa)
+> e em [CADERNO.md](CADERNO.md) (versão resumida, no formato de caderno).
+
 > `BigInteger` aparece **somente** em `src/Validador.java` e só para conferir resultados.
 > Soma, subtração, deslocamento e multiplicação são feitos pelo TAD próprio, `InteiroGrande`.
 
